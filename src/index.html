@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Cloth Simulation</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <canvas id="canvas"></canvas>
+
+        <div class="controls">
+            <h2>Parameters</h2>
+
+            <div class="control-group">
+                <label for="gravity">Gravity</label>
+                <input type="range" id="gravity" min="0" max="2" step="0.1" value="1">
+                <span id="gravityValue">1.0</span>
+            </div>
+
+            <div class="control-group">
+                <label for="stiffness">Stiffness</label>
+                <input type="range" id="stiffness" min="0.01" max="1" step="0.01" value="0.9">
+                <span id="stiffnessValue">0.9</span>
+            </div>
+
+            <div class="control-group">
+                <label for="damping">Damping</label>
+                <input type="range" id="damping" min="0" max="1" step="0.01" value="0.05">
+                <span id="dampingValue">0.05</span>
+            </div>
+
+            <div class="control-group">
+                <label for="wind">Wind</label>
+                <input type="range" id="wind" min="-5" max="5" step="0.1" value="0">
+                <span id="windValue">0.0</span>
+            </div>
+
+            <div class="control-group">
+                <label for="turbulence">Turbulence</label>
+                <input type="range" id="turbulence" min="0" max="3" step="0.1" value="0.5">
+                <span id="turbulenceValue">0.5</span>
+            </div>
+
+            <button id="resetBtn">Reset Cloth</button>
+        </div>
+
+        <div class="instructions">
+            Drag the cloth with your mouse
+        </div>
+    </div>
+
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/matter-js/0.19.0/matter.min.js"></script>
+    <script src="app.js"></script>
+</body>
+</html>
